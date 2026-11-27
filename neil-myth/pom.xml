@@ -27,7 +27,6 @@
         <guava.version>31.0.1-jre</guava.version>
         <druid.version>1.0.29</druid.version>
         <mysql-connector-java.version>8.0.26</mysql-connector-java.version>
-        <aspectjweaver.version>1.8.9</aspectjweaver.version>
         <disruptor.version>3.4.0</disruptor.version>
         <kryo.version>4.0.0</kryo.version>
         <rocketmq.version>5.2.0</rocketmq.version>
@@ -56,12 +55,6 @@
                 <groupId>mysql</groupId>
                 <artifactId>mysql-connector-java</artifactId>
                 <version>${mysql-connector-java.version}</version>
-            </dependency>
-
-            <dependency>
-                <groupId>org.aspectj</groupId>
-                <artifactId>aspectjweaver</artifactId>
-                <version>${aspectjweaver.version}</version>
             </dependency>
 
             <dependency>
